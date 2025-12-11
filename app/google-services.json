@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1087887176122",
+    "firebase_url": "https://prak8mobile-21419-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "prak8mobile-21419",
+    "storage_bucket": "prak8mobile-21419.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087887176122:android:64b39cbd33e26df8a52d83",
+        "android_client_info": {
+          "package_name": "com.naya.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM3_XCpGxA6eQ8spYm1AucuQsn0oUd0us"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
